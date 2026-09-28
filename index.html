@@ -79,17 +79,15 @@
 
                 <div style="margin-right: 220px;">
                   <p style="margin-bottom: 5px;margin-top: 50px;">
-                     I am a CS PhD candidate (2023-) at Dartmouth College. I earned my <a href="https://eecs.berkeley.edu/">Master's degree in EECS</a> at UC Berkeley. <br>
+                     I am a CS PhD candidate at Dartmouth College. I earned my <a href="https://eecs.berkeley.edu/">Master's degree in EECS</a> at UC Berkeley. <br>
                      Previously, I interned at <a href="https://research.ibm.com/topics/ai-for-code"><strong>Salesforce AI Research</strong>.</a><br>
                   </p>
                   <p style="margin-top: 5px;">
                   </p>
-                    <strong>Research:</strong>&nbsp; My research focuses on developing evaluation metrics and systems for ML models, spanning three dimensions: training quality, output reliability and hyperparameter.
-                    This research contributes to 
+                    <strong>Research:</strong>&nbsp; My research focuses on developing evaluation metrics and systems for ML models. This research contributes to:
                     <ul>
-                      <li><strong>Efficient training</strong>:&nbsp; LLM fine-tuning [<a href="#tb">4</a>, <a href="#tb_on_finetune">9</a>, <a href="#alpha_expert">10</a>], hyperparameter optimization [<a href="#mdtree">7</a>]</li>
-                      <li><strong>Auto-evaluation</strong>:&nbsp; LLM verification for reasoning [<a href="#verify">1</a>], LLM-judge fine-tuning [<a href="#judge_finetune">3</a>]</li>
-                      <li><strong>Inference optimization</strong>:&nbsp; pruning [<a href="#alphaprune">5</a>, <a href="#three">8</a>], parallel decoding [<a href="#dlm">2</a>], ensembling [<a href="#sharpb">6</a>] </li>
+                      <li><strong>LLM Agent</strong>:&nbsp; Self-evolution & Agentic RL [<a href="#jitmem">1</a>], LLM verification for reasoning [<a href="#verifysteer">2</a>, <a href="#verify">3</a>, <a href="#judge_finetune">6</a>]</li>
+                      <li><strong>Training/inference optimization</strong>:&nbsp; parallel decoding [<a href="#dlm">4</a>], s fine-tuning [<a href="#tb">7</a>, <a href="#tb_on_finetune">12</a>, <a href="#alpha_expert">13</a>], pruning [<a href="#alphaprune">8</a>, <a href="#three">11</a>]</li>
                     </ul>
                   </p>
                 </div>
@@ -151,8 +149,63 @@
       <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto; margin-bottom: 30px;"><tbody>
         <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
           <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
-              <img src='images/v_in_v.png' width="250">
+              <img src='images/Figure1_MemCurator_Train.png' width="250">
               <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[1]</span>
+          </td>
+          <td style="padding:20px;width:75%;vertical-align:middle">
+            <a href="https://arxiv.org/abs/2609.27334">
+              <papertitle id="jitmem">Just-in-Time Memory: Learning to Curate Task-Adaptive Memory for LLM Agents</papertitle>
+            </a>
+            <br>
+              <strong>Yefan Zhou</strong>,
+              Yang Li,
+              Zeyu Leo Liu,
+              Semih Yavuz,
+              Shafiq Joty
+            <br>
+            <p style="margin-top: 5px; margin-bottom: 0px;">
+            </p>
+            <em><strong>arXiv</em> 2026</strong>
+            <br>
+            <a href="https://arxiv.org/abs/2609.27334">Paper</a> /
+            <a href="https://self-evolving-agents.salesforceresearch.ai/papers/jitmem/index.html">Project</a>
+            <p>
+              <font color="#9900FF"> [LLM agents, agent memory, self-evolution] </font>
+            </p>
+          </td>
+        </tr>
+        <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
+          <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
+              <img src='images/Verification_mistake_demo.jpg' width="250">
+              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[2]</span>
+          </td>
+          <td style="padding:20px;width:75%;vertical-align:middle">
+            <a href="https://arxiv.org/abs/2605.20745">
+              <papertitle id="verifysteer">The Hidden Signal of Verifier Strictness: Controlling and Improving Step-Wise Verification via Selective Latent Steering</papertitle>
+            </a>
+            <br>
+              <strong>Yefan Zhou</strong>,
+              Yilun Zhou,
+              Austin Xu,
+              Soroush Vosoughi,
+              Shafiq Joty,
+              Jiang Gui
+            <br>
+            <p style="margin-top: 5px; margin-bottom: 0px;">
+            </p>
+            <em><strong>arXiv</em> 2026</strong>
+            <br>
+            <a href="https://arxiv.org/abs/2605.20745">Paper</a> /
+            <a href="https://github.com/YefanZhou/VerifySteer">Code</a>
+            <p>
+              <font color="#9900FF"> [step-wise verification, latent steering, judge for reasoning] </font>
+            </p>
+          </td>
+        </tr>
+        <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
+          <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
+              <img src='images/v_in_v.png' width="250">
+              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[3]</span>
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://openreview.net/pdf?id=DcEuBwrWnB">
@@ -182,7 +235,7 @@
         <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
           <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
               <img src='images/dlm.png' width="250">
-              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[2]</span>
+              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[4]</span>
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://arxiv.org/abs/2508.19982">
@@ -213,7 +266,7 @@
         <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()">
           <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
               <img src='images/rl4nla.jpeg' width="250">
-              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[3]</span>
+              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[5]</span>
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://arxiv.org/abs/2605.18004">
@@ -242,7 +295,7 @@
         <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()">
           <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
               <img src='images/judge_finetune.png' width="250">
-              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[4]</span>
+              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[6]</span>
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://arxiv.org/abs/2508.19982">
@@ -269,7 +322,7 @@
         <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
           <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
               <img src='images/tempbalance.png' width="250">
-              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[5]</span>
+              <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[7]</span>
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://arxiv.org/abs/2312.00359">
@@ -298,7 +351,7 @@
         <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
             <td style="padding:20px 20px 20px 55px;width:25%;vertical-align:middle;position:relative;">
                 <img src='images/alphaprune.png' width="250">
-                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[6]</span>
+                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[8]</span>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2410.10912">
@@ -326,7 +379,7 @@
           <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
             <td style="padding:20px 20px 20px 55px;width:25%;vertical-align:middle;position:relative;">
                 <img src='images/sharpb.png' width="250">
-                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[7]</span>
+                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[9]</span>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2407.12996">
@@ -358,7 +411,7 @@
           <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
             <td style="padding:20px 20px 20px 55px;width:25%;vertical-align:middle;position:relative;">
                 <img src='images/md_tree.png' width="250">
-                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[8]</span>
+                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[10]</span>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2406.16988">
@@ -387,7 +440,7 @@
           <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()" style="background-color: #ecf1de;">
             <td style="padding:20px 20px 20px 55px;width:25%;vertical-align:middle;position:relative;">
                 <img src='images/overview_sharp.png' width="250">
-                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[9]</span>
+                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[11]</span>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2305.18383">
@@ -415,7 +468,7 @@
           <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()">
             <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
                 <img src='images/emnlp2024.png' width="250">
-                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[10]</span>
+                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[12]</span>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/pdf/2410.12178">
@@ -444,7 +497,7 @@
           <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()">
             <td style="padding:5px 5px 10px 55px;width:25%;vertical-align:middle;position:relative;">
                 <img src='images/alpha_expert.png' width="250">
-                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[11]</span>
+                <span style="position:absolute;top:10px;left:38px;font-size:14px;color:#666;">[13]</span>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2410.10054">
